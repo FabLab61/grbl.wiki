@@ -8,6 +8,8 @@ NOTE: This method compiles the source code into a new hex and automatically uplo
 
 _NOTE: Before starting, make sure that any older installation of Grbl has been completely removed from the Arduino IDE._
 
+_NOTE: There have been reports of upload failures on some older Arduino boards. Typically, re-flashing the Arduino boot loader fixes this problem. This can be performed by a separate Arduino quite easily, and there are numerous online resources to show you how._
+
 1. Download the Grbl source code (v0.9i).
  * Click the ```Download ZIP``` button on the lower right side of the home page. 
  * Once downloaded, unzip it and you'll have a folder called ```grbl-master``` or something similar. 
@@ -29,7 +31,6 @@ Once you have your ```Grbl``` library set up in the Arduino IDE, you can update,
 
 No fuss! No muss!
 
-**NOTE: There have been reports of upload failures on some older Arduino boards. Typically, re-flashing the Arduino boot loader fixes this problem. This can be performed by a separate Arduino quite easily, and there are numerous online resources to show you how.**
 
 # For Mac OS X: 
 _Last updated: 2012-01-29 by chamnit. (Tested on OS X 10.7, 10.6, 10.4 and the Arduino IDE r22,v1.0)_
