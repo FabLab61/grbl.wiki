@@ -29,6 +29,8 @@ Once you have your ```Grbl``` library set up in the Arduino IDE, you can update,
 
 No fuss! No muss!
 
+**NOTE: There have been reports of upload failures on some older Arduino boards. Typically, re-flashing the Arduino boot loader fixes this problem. This can be performed by a separate Arduino quite easily, and there are numerous online resources to show you how.**
+
 # For Mac OS X: 
 _Last updated: 2012-01-29 by chamnit. (Tested on OS X 10.7, 10.6, 10.4 and the Arduino IDE r22,v1.0)_
 
