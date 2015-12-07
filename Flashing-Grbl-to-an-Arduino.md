@@ -107,6 +107,12 @@ Note that the only change between the two versions is the change from `-cstk500v
 ### Additional Linux Resources:
 * **[An easy linux flashing script by Atrixium](http://dl.dropbox.com/u/54312401/grbl/grblflash)**
 
+**To flash with USBASP:** 
+If you normally use Arduino IDE with the "Upload using programmer" option
+
+Call avrdude but with the USBASP options set
+
+`/home/user/arduino-nightly/hardware/tools/avr/bin/avrdude -C/home/dgtlmoon/arduino-nightly/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -cusbasp -Pusb -Uflash:w:./grbl_v0_9j_atmega328p_16mhz_115200.hex:i`
 
 # Other General References for Flashing Grbl:
 
