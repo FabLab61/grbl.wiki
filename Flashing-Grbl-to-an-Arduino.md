@@ -113,6 +113,16 @@ Call avrdude but with the USBASP options set
 ### Additional Linux Resources:
 * **[An easy linux flashing script by Atrixium](http://dl.dropbox.com/u/54312401/grbl/grblflash)**
 
+# Common Flashing Errors
+**error "avrdude: stk500_recv(): programmer is not responding Problem uploading to board"** 
+
+can present itself when your arduino UNO has a firmware <=3.3  <br> 
+workaround is to flash an updated bootloader using an ISP programmer. <br>
+to check your UNO firmware version: <br>
+go to File>Preferences>"show verbose output during"> Upload.<br>
+this issue is non-OS dependent.  <br>
+[see issue #760 for more](https://github.com/grbl/grbl/issues/760)  
+
 # Other General References for Flashing Grbl:
 
 * **[Synthetos grblshield](http://www.synthetos.com/wiki/index.php?title=Getting_grbl)** _(Last updated 1/2012)_
