@@ -12,4 +12,4 @@ _This wiki is intended to provide information on known bugs. Please feel free to
 
 * Clone Arduino boards using the CH340G USB to Serial chip experience occasional transmission errors and their use is at your own risk. There is no current fix for this problem on CH340G equipped boards.
 
-* Genuine Arduino boards and clone Arduino boards using the Atmel 16U2 USB to Serial chip also experience occasional transmission errors and it is recommended that users re-flash the 16U2 chip with updated firmware that can be found in issue 845 here https://github.com/grbl/grbl/issues/845
+* Genuine Arduino boards and clone Arduino boards using the Atmel 16U2 USB to Serial chip also experience occasional transmission errors and it is recommended that users re-flash the 16U2 chip with updated firmware. You can use the instructions here: https://www.arduino.cc/en/Hacking/DFUProgramming8U2 to falsh the new firmware, and the new firmware can be found here:http://www.alexholden.net/misc/USBtoSerial_arduino.zip  Many thanks to user AlexHolden for taking the time to edit the firmware to solve this problem.
