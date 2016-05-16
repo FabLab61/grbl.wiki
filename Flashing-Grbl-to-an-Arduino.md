@@ -75,7 +75,10 @@ For those drawn to a CLI: Browse to the directory where you new hex files reside
 
 `avrdude -p m328p -D -PCOM3 -c arduino -b 115200 -U flash:w:grbl.hex`
 
-# For Linux: 
+# For Linux:
+
+`avrdude -v -patmega328p -Uflash:w:grbl_v0_9j_atmega328p_16mhz_115200.hex:i -carduino -b 57600 -P /dev/ttyUSBX`
+
 _Last updated: 2012-01-30 by Atrixium. (Tested on Linux Mint 9 (Ubuntu 10.04) and the Arduino Uno and IDE V1.0)_
 
 The tools for flashing grbl to an Arduino (called AVRDUDE) are included with the Arduino IDE [software](http://arduino.cc/en/Main/Software). The following instructions have been tested and work for the Arduino Uno. For others, your mileage may vary.  
