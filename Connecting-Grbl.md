@@ -55,10 +55,10 @@ _Last Updated: 2012-02-03 by edwardrford._
 # Method Four : Arduino CNC Shield or Raspberry Pi CNC Board/Hat
 _Last Updated: 2016-06-10 by Protoneer._
 
-[Arduino CNC Shield](http://blog.protoneer.co.nz/arduino-cnc-shield/) - 3 independent axes and one clone axis.Uses Pololu Stepper Drivers with all GRBL pins exposed. GRBL 0.9 Compatible.
+[Arduino CNC Shield](http://blog.protoneer.co.nz/arduino-cnc-shield/) - 3 independent axes and one clone axis.Uses Pololu Stepper Drivers with all GRBL pins exposed. GRBL 0.9 Compatible. RC filters on end stops and Probe pins.
 ![Arduino CNC Shield](http://blog.protoneer.co.nz/wp-content/uploads/2013/07/Arduino_CNC_Sheild_V310_Populated.jpg)
 
-[Raspberry Pi CNC board/hat](http://wiki.protoneer.co.nz/Raspberry_Pi_CNC) - 3 independent axes + 1 clonable drive and with removable screw terminals.Uses Pololu Stepper Drivers with all GRBL pins exposed. GRBL 0.9 Compatible.
+[Raspberry Pi CNC board/hat](http://wiki.protoneer.co.nz/Raspberry_Pi_CNC) - 3 independent axes + 1 clonable drive and with removable screw terminals.Uses Pololu Stepper Drivers with all GRBL pins exposed. GRBL 0.9 Compatible. RC filters on end stops and Probe pins.
 ![Raspberry Pi CNC board/hat](http://wiki.protoneer.co.nz/images/5/56/RPI-CNC-V258-Front.jpg)
 
 ***
