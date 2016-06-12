@@ -83,7 +83,7 @@ Click start, in the run box, type `cmd`  or find the command prompt in your star
 
 Change your working directory to the directory that contains the grbl source code:
 
-`cd  C:\gbrlpath`
+`cd  C:\grblpath`
 
 type 
 
