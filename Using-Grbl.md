@@ -162,6 +162,7 @@ http://www.contraptor.org/forum/t-287260/gcode-sender-program
 
 #### LaserGRBL [Windows]
 https://github.com/arkypita/LaserGRBL/
+Laser optimized GUI for Grbl (work in progress but still working)
 
 -------
 
