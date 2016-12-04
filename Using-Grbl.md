@@ -160,6 +160,9 @@ Currently under development in C#   https://github.com/nm156/CNCInfusion
 https://github.com/downloads/OttoHermansson/GcodeSender/gcodesender.exe
 http://www.contraptor.org/forum/t-287260/gcode-sender-program
 
+#### LaserGRBL [Windows]
+https://github.com/arkypita/LaserGRBL/
+
 -------
 
 ## Serial Emulators:
