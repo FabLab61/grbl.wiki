@@ -1,3 +1,6 @@
+*****
+## Grbl v1.1 has been released at our new [site](https://github.com/gnea/grbl)! The old site will eventually be phased out.
+*****
 _This wiki page is intended to provide various instructions on how to use Grbl. Please feel free to contribute and help keep this page up-to-date!_
 
 ## Getting Started (For New Users.)
