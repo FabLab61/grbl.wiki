@@ -1,3 +1,6 @@
+*****
+## Grbl v1.1 has been released at our new [site](https://github.com/gnea/grbl)! The old site will eventually be phased out.
+*****
 _Please feel free to contribute more up-to-date answers or questions!_
 
 #### How do you pronounce Grbl!?
