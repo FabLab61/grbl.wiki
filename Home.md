@@ -1,5 +1,6 @@
+*****
 ## Grbl v1.1 has been released at our new [site](https://github.com/gnea/grbl)! The old site will eventually be phased out.
-***
+*****
 _Welcome to the grbl wiki! Please feel free to modify these pages to help keep grbl up-to-date!_
 
 ### About Grbl
