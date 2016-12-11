@@ -1,3 +1,6 @@
+*****
+## Grbl v1.1 has been released at our new [site](https://github.com/gnea/grbl)! The old site will eventually be phased out.
+*****
 _This page is intended to be a central place where grbl future development path of features are listed. Feel free to discuss and place any insightful comments into the 'Issues' messaging board._
 
 ## Possibilities
@@ -8,4 +11,3 @@ _This page is intended to be a central place where grbl future development path 
 * **Lathe branch**: Not to difficult to port to a lathe, since they are only two axis. Just time and effort needed for this.
 * **Synchronized spindle**: Synchronizing the spindle with axes movement would be a great challenge. This is commonly used for mill threading and for advanced machining of complex lathe parts. The main issue here is ensuring that the axes stepper motors do not exceed their acceleration limits, because if they do, steps and location will be lost. Typically a motor encoder is used to detect spindle rotation (steppers don't have enough torque or speed for driving spindles), and synchronizing the spindle motor encoder and axis stepper motor can be difficult to do robustly and universally for varying setups and would require a special motion mode that doesn't use Grbl's acceleration planner. This feature is usually more successful on an ad hoc basis, where motions are tuned for each machine.
 * **Other Advanced Controller Features:** Program resume (restart a job midway), block deletes, single block mode, and '%' program mode.
-
