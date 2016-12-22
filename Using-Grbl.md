@@ -169,7 +169,6 @@ Laser optimized GUI for Grbl https://github.com/arkypita/LaserGRBL/
 - Image import (Raster 2 Laser)
 - 2D Graphic preview for engraving/cutting (with grayscale mapping)
 - Compatible with Grbl v0.9 and v1.1
-- Easy-To-Use Overrides control
 
 ![LaserGRBL_preview](https://cloud.githubusercontent.com/assets/8782035/21350108/ed218200-c6b5-11e6-9712-21de7bf7a1ea.jpg)
 
