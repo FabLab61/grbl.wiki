@@ -66,6 +66,17 @@ _Last Updated: 2016-06-10 by Protoneer._
 
 ***
 
+# Method Five: DRV2588
+
+[DRV2588] - The DRV8825 provides an integrated motor driver solution for printers, scanners, and other automated
+The device has two H-bridge drivers and a microstepping indexer, and is intended to drive a bipolar stepper motor.
+![DRV2588 v2](http://fritzing.org/media/fritzing-repo/projects/s/stepper-motor-with-drv8825-cnc-router-grbl/images/drv8825_arduino_1.2_bb.png)
+
+## Resources  
+[Fritzing](http://fritzing.org/projects/stepper-motor-with-drv8825-cnc-router-grbl)
+
+
+***
 # NOT SUPPORTED: H-bridge drivers.
 
 _Some early work on supporting this can be found [here](http://ssecganesh.blogspot.de/2008/05/driving-stepper-motor-using-uln2003.html). It is out-dated and uses Grbl v0.7._
